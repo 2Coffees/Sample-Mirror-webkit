@@ -1,0 +1,42 @@
+# --- Xcode ---
+## Build artifacts
+build/
+DerivedData/
+
+## Personal settings (window positions, open files, etc.)
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+
+## Root level Swift Package Manager hardware/cache
+.swiftpm/
+.build/
+
+## Xcode Workspace settings
+!default.xcworkspace
+
+# --- Dependency Managers ---
+## CocoaPods (Delete if you only use SPM)
+Pods/
+*.xcworkspace
+# Note: If you want to share your workspace, use: !*.xcworkspace
+
+## Carthage
+Carthage/Build/
+
+# --- SwiftLint ---
+.swiftlint-cache/
+
+# --- macOS Junk ---
+.DS_Store
+*.swp
+*.lock
+
+# --- Localization ---
+*.moved-aside
